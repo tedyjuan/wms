@@ -1,0 +1,9 @@
+singkatan penamaan database
+wms = Warehouse Management System -> nama sistem
+inv = Inventory (Persediaan / Stok Barang) → Menunjukkan tabel yang berkaitan dengan stok, barang, dan transaksi
+sm  = System Master (Master Data) → Digunakan untuk tabel master data 
+ar  = (Accounts Receivable - Piutang) → Tabel terkait piutang pelanggan dan faktur.
+cas = (Cash & Bank) → Tabel terkait kas, saldo kas, dan rekening bank.
+gen = (General / General Ledger) → Tabel pengaturan umum & referensi keuangan.
+pi  = (Personnel Information) → Tabel terkait data karyawan.
+fin = (Finance / Akuntansi) → Tabel terkait akuntansi & sub-akun keuangan.
